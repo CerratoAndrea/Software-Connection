@@ -1,0 +1,69 @@
+README DEL PROGETTO: SVILUPPO APPLICAZIONE WEB
+
+Questo documento elenca i task principali da completare per il progetto di sviluppo dell'applicazione web, focalizzandosi su sicurezza, routing, frontend e business intelligence.
+
+==================================================
+
+1. SICUREZZA E AUTENTICAZIONE (SPRING SECURITY)
+   (Implementazione della gestione utenti e autenticazione nel backend)
+
+   [ ] 1.1. Configurazione di Base
+        - Aggiungere le dipendenze di Spring Security e configurare i filtri.
+   [ ] 1.2. Gestione Utenti (UserDetailsService)
+        - Implementare un UserDetailsService personalizzato per caricare i dettagli utente dal DB.
+   [ ] 1.3. Form di Login/Logout
+        - Implementare i flussi standard di login e logout.
+   [ ] 1.4. Protezione degli Endpoint
+        - Definire regole di autorizzazione (hasRole(), authenticated()) per proteggere gli endpoint API.
+   [ ] 1.5. Gestione delle Password
+        - Assicurarsi che le password siano crittografate (es. con BCryptPasswordEncoder).
+
+==================================================
+
+2. ROUTING E PAGINE DELL'APP (ROOT)
+   (Definizione della struttura di navigazione del frontend)
+
+   [ ] 2.1. Definizione delle Route Principali
+        - Mappare le route necessarie (es. /login, /dashboard, /settings, /risorse/:id).
+   [ ] 2.2. Pagina di Login/Registrazione
+        - Creare le route e i componenti per l'autenticazione.
+   [ ] 2.3. Pagina Dashboard
+        - Creare la route per la pagina principale post-login.
+   [ ] 2.4. Pagine Dettaglio/Gestione
+        - Definire le route per la visualizzazione e modifica delle entità.
+   [ ] 2.5. Guardie di Route (Autorizzazione)
+        - Implementare la logica per proteggere le route da utenti non autenticati.
+
+==================================================
+
+3. SVILUPPO PAGINE DI FRONTEND (UI/UX)
+   (Sviluppo effettivo dell'interfaccia utente)
+
+   [ ] 3.1. Struttura di Base (Layout)
+        - Definire il layout generale (navigazione, sidebar, footer).
+   [ ] 3.2. Componenti Riutilizzabili
+        - Creare componenti UI come pulsanti, form, tabelle, modali.
+   [ ] 3.3. Integrazione con API
+        - Collegare i componenti di frontend con gli endpoint API per il recupero e l'invio dei dati.
+   [ ] 3.4. Validazione dei Form
+        - Implementare la validazione lato client per i form.
+   [ ] 3.5. Design Responsivo
+        - Assicurare la corretta visualizzazione su desktop e mobile.
+
+==================================================
+
+4. DASHBOARD SU METABASE (BUSINESS INTELLIGENCE)
+   (Configurazione e creazione di un pannello di analisi)
+
+   [ ] 4.1. Installazione/Setup di Metabase
+        - Avviare l'istanza di Metabase.
+   [ ] 4.2. Connessione al Database
+        - Collegare Metabase al database dell'applicazione.
+   [ ] 4.3. Creazione di Query Base
+        - Definire le prime query analitiche (es. Utenti totali, Tendenze di crescita).
+   [ ] 4.4. Dashboard Iniziale
+        - Creare una Dashboard che aggreghi le query più importanti.
+   [ ] 4.5. Permessi e Accesso
+        - Configurare i permessi per l'accesso alla Dashboard e ai dati.
+
+==================================================
